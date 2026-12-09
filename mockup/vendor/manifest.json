@@ -1,0 +1,75 @@
+{
+  "note": "Erzeugt von `dwg mockup build`. Quelle ist das Kitchen-Repo (PowerBI-Kitchen-), nicht von Hand ändern.",
+  "kitchen": {
+    "branch": "origin/main",
+    "commit": "d2cfa39993e3dc4c216f8c1e19ce181cfd5b4c52",
+    "dirty": false
+  },
+  "files": {
+    "layout/pixelgrid.mjs": {
+      "from": "assets/mockup/pixelgrid.js",
+      "sourceSha256": "80eb15d7c1c91ce5be12c1a506029f58270752dd623384c63307929c121dd18c",
+      "sha256": "ee1a7cb57532475ba9f1cac54433979f6906455325bcd91beabc8812823e5226"
+    },
+    "mockup/vendor/pixelgrid.js": {
+      "from": "assets/mockup/pixelgrid.js",
+      "sourceSha256": "80eb15d7c1c91ce5be12c1a506029f58270752dd623384c63307929c121dd18c",
+      "sha256": "80eb15d7c1c91ce5be12c1a506029f58270752dd623384c63307929c121dd18c"
+    },
+    "layout/pixelgrid.d.ts": {
+      "from": "assets/mockup/pixelgrid.d.ts",
+      "sourceSha256": "4db481edc56d2c2283d1f4a261d1f4ca3ebf9f1ac932c0e4014648940532dcac",
+      "sha256": "4db481edc56d2c2283d1f4a261d1f4ca3ebf9f1ac932c0e4014648940532dcac"
+    },
+    "mockup/vendor/gridcheck.js": {
+      "from": "assets/mockup/gridcheck.js",
+      "sourceSha256": "544af481969c3c7b9641bdfc0669120f1e142336e4d448994260878f678e4796",
+      "sha256": "544af481969c3c7b9641bdfc0669120f1e142336e4d448994260878f678e4796"
+    },
+    "mockup/vendor/a11y.js": {
+      "from": "assets/mockup/a11y.js",
+      "sourceSha256": "fba5a96cb9bdb5ccea056141fdb629e231edd9058a59029f914c519aab230398",
+      "sha256": "fba5a96cb9bdb5ccea056141fdb629e231edd9058a59029f914c519aab230398"
+    },
+    "mockup/vendor/skill/scripts/mockup_spec.py": {
+      "from": ".claude/skills/mockup-to-powerbi/scripts/mockup_spec.py",
+      "sourceSha256": "f4465162cf83e87a1a8197f30a8d549798860cd93bc923cf94fc395f69d9c37e",
+      "sha256": "f4465162cf83e87a1a8197f30a8d549798860cd93bc923cf94fc395f69d9c37e"
+    },
+    "mockup/vendor/skill/scripts/mockup_to_pbir.py": {
+      "from": ".claude/skills/mockup-to-powerbi/scripts/mockup_to_pbir.py",
+      "sourceSha256": "baf301f72a02185f6496795ffc2bcada3544d43a1b7288e6d36add0e279f4557",
+      "sha256": "baf301f72a02185f6496795ffc2bcada3544d43a1b7288e6d36add0e279f4557"
+    },
+    "mockup/vendor/skill/references/mockup-spec.schema.json": {
+      "from": ".claude/skills/mockup-to-powerbi/references/mockup-spec.schema.json",
+      "sourceSha256": "1623cdccd7de9a3242727588b26c40bdc4762e6f06526800f5e91c74e45b9a7b",
+      "sha256": "1623cdccd7de9a3242727588b26c40bdc4762e6f06526800f5e91c74e45b9a7b"
+    },
+    "mockup/test/contract/pbi-quer-ansichten-wechsel.mockup-spec.json": {
+      "from": "tests/mockup/contract.fixtures/pbi-quer-ansichten-wechsel.mockup-spec.json",
+      "sourceSha256": "e69c76d9d7f263c3a55683d91194af352c8152745a3b056da0f91d306f132548",
+      "sha256": "e69c76d9d7f263c3a55683d91194af352c8152745a3b056da0f91d306f132548"
+    },
+    "mockup/test/contract/pbi-handy.mockup-spec.json": {
+      "from": "tests/mockup/contract.fixtures/pbi-handy.mockup-spec.json",
+      "sourceSha256": "d9e5f4dfc02ac6bcbde047da61c204f81ea663ef267f483f6de4e2fbec12ab4b",
+      "sha256": "d9e5f4dfc02ac6bcbde047da61c204f81ea663ef267f483f6de4e2fbec12ab4b"
+    },
+    "mockup/test/contract/app-quer-burger.mockup-spec.json": {
+      "from": "tests/mockup/contract.fixtures/app-quer-burger.mockup-spec.json",
+      "sourceSha256": "83ceeb9c200475a59a466c1543681175437322d9cb9b7553fd453f307085fb59",
+      "sha256": "83ceeb9c200475a59a466c1543681175437322d9cb9b7553fd453f307085fb59"
+    },
+    "mockup/test/contract/app-handy-chips-aus.mockup-spec.json": {
+      "from": "tests/mockup/contract.fixtures/app-handy-chips-aus.mockup-spec.json",
+      "sourceSha256": "dbf4a9f84cfba896cef2275cc58ee939f3c5c8c91a37c134faa27a60ca52e145",
+      "sha256": "dbf4a9f84cfba896cef2275cc58ee939f3c5c8c91a37c134faa27a60ca52e145"
+    },
+    "mockup/test/contract/pbi-raster-frei-en.mockup-spec.json": {
+      "from": "tests/mockup/contract.fixtures/pbi-raster-frei-en.mockup-spec.json",
+      "sourceSha256": "565e838d1eb42e951a901f4d7c7281294d7887a8e08bccaf7085bfc5e6da621c",
+      "sha256": "565e838d1eb42e951a901f4d7c7281294d7887a8e08bccaf7085bfc5e6da621c"
+    }
+  }
+}

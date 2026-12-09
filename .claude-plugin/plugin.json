@@ -1,0 +1,32 @@
+{
+  "name": "dwg",
+  "version": "0.1.1",
+  "description": "Sketch report pages with Claude in MockupKitchen, check them, and build a Microsoft Fabric App and the same Power BI report (PBIP) from one app spec, with the visuals ChartKitchen and P&L Statement byDatenWG.",
+  "author": {
+    "name": "Daten-WG",
+    "url": "https://datenwgknowledgekitchen.com"
+  },
+  "homepage": "https://github.com/Losveratos/dwg-cli",
+  "repository": "https://github.com/Losveratos/dwg-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "power-bi",
+    "fabric",
+    "rayfin",
+    "pbip",
+    "pbir",
+    "mockupkitchen",
+    "chartkitchen",
+    "ibcs"
+  ],
+  "mcpServers": {
+    "dwg": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/dwg.mjs",
+        "mcp",
+        "--live"
+      ]
+    }
+  }
+}
